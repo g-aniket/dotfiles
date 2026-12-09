@@ -1,0 +1,11 @@
+# Ignore OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Never commit a local cache or a rendered artifact
+.cache/
+node_modules/
+shots/
+.taste-skill/

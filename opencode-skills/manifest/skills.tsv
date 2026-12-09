@@ -1,0 +1,80 @@
+id	group	repo	license
+design-taste-frontend	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	unspecified
+hallmark	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	unspecified
+impeccable	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	Apache 2.0
+boring-engineering	design-systems	(local import, source unrecorded)	MIT
+color-systems	design-systems	(local import, source unrecorded)	MIT
+drawio	design-systems	(local import, source unrecorded)	unspecified
+icon-systems	design-systems	(local import, source unrecorded)	MIT
+illustration-flat	design-systems	(local import, source unrecorded)	unspecified
+log-analysis	diagnostics	(local import, source unrecorded)	unspecified
+readonly-audit	security	(local import, source unrecorded)	unspecified
+responsive-design	design-systems	(local import, source unrecorded)	MIT
+skeleton-screens	design-systems	(local import, source unrecorded)	MIT
+ui-animation	design-systems	(local import, source unrecorded)	MIT
+unslop	design-systems	(local import, source unrecorded)	CC-BY-4.0
+view-transitions	design-systems	(local import, source unrecorded)	MIT
+web-typography	design-systems	(local import, source unrecorded)	MIT
+brand-guidelines	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+canvas-design	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+docx	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+frontend-design	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+pdf	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+pptx	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+theme-factory	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+webapp-testing	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+xlsx	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+upwork-client-messenger	freelance	abullaisi/upwork-skills	MIT
+upwork-invitation-responder	freelance	abullaisi/upwork-skills	MIT
+upwork-job-qualifier	freelance	abullaisi/upwork-skills	MIT
+upwork-profile-optimizer	freelance	abullaisi/upwork-skills	MIT
+upwork-proposal-writer	freelance	abullaisi/upwork-skills	MIT
+oss-contribute	oss	chiruu12/OSS-Skills	MIT
+oss-debug-ci	oss	chiruu12/OSS-Skills	MIT
+oss-evaluate-repo	oss	chiruu12/OSS-Skills	MIT
+oss-explore-repo	oss	chiruu12/OSS-Skills	MIT
+oss-find-issue	oss	chiruu12/OSS-Skills	MIT
+oss-find-real-issues	oss	chiruu12/OSS-Skills	MIT
+oss-learn-stack	oss	chiruu12/OSS-Skills	MIT
+oss-post-pr	oss	chiruu12/OSS-Skills	MIT
+oss-prep-to-contribute	oss	chiruu12/OSS-Skills	MIT
+oss-review-prs	oss	chiruu12/OSS-Skills	MIT
+oss-second-contribution	oss	chiruu12/OSS-Skills	MIT
+oss-setup-dev-env	oss	chiruu12/OSS-Skills	MIT
+oss-submit-pr	oss	chiruu12/OSS-Skills	MIT
+oss-write-docs	oss	chiruu12/OSS-Skills	MIT
+oss-write-tests	oss	chiruu12/OSS-Skills	MIT
+ai-operator-coding-standards	personal	local	unspecified
+api-guide-writer	personal	local	unspecified
+docsmith-brand	personal	local	unspecified
+fluid-flow-prompt-generator	personal	local	unspecified
+code-review	planning	mattpocock/skills	MIT
+domain-modeling	planning	mattpocock/skills	MIT
+grill-me	planning	mattpocock/skills	MIT
+grilling	planning	mattpocock/skills	MIT
+pr	planning	mattpocock/skills	MIT
+research	planning	mattpocock/skills	MIT
+to-spec	planning	mattpocock/skills	MIT
+to-tickets	planning	mattpocock/skills	MIT
+differential-review	security	waybarrios/opencode-power-pack	unspecified
+insecure-defaults	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
+security-review	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
+security-threat-model	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
+sharp-edges	security	waybarrios/opencode-power-pack	unspecified
+brainstorming	superpowers	obra/superpowers	MIT
+diagnosing-superpowers	superpowers	obra/superpowers	MIT
+dispatching-parallel-agents	superpowers	obra/superpowers	MIT
+executing-plans	superpowers	obra/superpowers	MIT
+finishing-a-development-branch	superpowers	obra/superpowers	MIT
+receiving-code-review	superpowers	obra/superpowers	MIT
+requesting-code-review	superpowers	obra/superpowers	MIT
+subagent-driven-development	superpowers	obra/superpowers	MIT
+systematic-debugging	superpowers	obra/superpowers	MIT
+test-driven-development	superpowers	obra/superpowers	MIT
+using-git-worktrees	superpowers	obra/superpowers	MIT
+using-superpowers	superpowers	obra/superpowers	MIT
+verification-before-completion	superpowers	obra/superpowers	MIT
+writing-plans	superpowers	obra/superpowers	MIT
+writing-skills	superpowers	obra/superpowers	MIT
+hyperframes	video	heygen-com/hyperframes	unspecified
+media-use	video	heygen-com/hyperframes	unspecified
