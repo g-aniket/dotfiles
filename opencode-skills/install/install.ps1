@@ -136,6 +136,41 @@ $sources = @(
             @{ From = 'skills/insecure-defaults';      To = 'insecure-defaults' }
             @{ From = 'skills/differential-review';    To = 'differential-review' }
             @{ From = 'skills/sharp-edges';            To = 'sharp-edges' }
+            @{ From = 'skills/semgrep';                To = 'semgrep' }
+        )
+    }
+    @{
+        # Engineering breadth: a11y, perf, API design, CI/CD, release. MIT.
+        Repo  = 'addyosmani/agent-skills'
+        Items = @(
+            @{ From = 'skills/accessibility-engineering'; To = 'accessibility-engineering' }
+            @{ From = 'skills/performance-optimization';  To = 'performance-optimization' }
+            @{ From = 'skills/api-and-interface-design';  To = 'api-and-interface-design' }
+            @{ From = 'skills/ci-cd-and-automation';      To = 'ci-cd-and-automation' }
+            @{ From = 'skills/shipping-and-launch';       To = 'shipping-and-launch' }
+        )
+    }
+    @{
+        # Marketing: copy, launch campaign, analytics. MIT.
+        Repo  = 'coreyhaines31/marketingskills'
+        Items = @(
+            @{ From = 'skills/copywriting'; To = 'copywriting' }
+            @{ From = 'skills/launch';      To = 'launch' }
+            @{ From = 'skills/analytics';   To = 'analytics' }
+        )
+    }
+    @{
+        # Official shadcn skill. Large repo: sparse checkout to skills/.
+        Repo   = 'shadcn-ui/ui'
+        Sparse = 'skills'
+        Items  = @(
+            @{ From = 'skills/shadcn'; To = 'shadcn' }
+        )
+    }
+    @{
+        Repo  = 'currents-dev/playwright-best-practices-skill'
+        Items = @(
+            @{ From = 'playwright-best-practices'; To = 'playwright-best-practices' }
         )
     }
     @{

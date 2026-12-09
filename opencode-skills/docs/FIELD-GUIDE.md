@@ -1,7 +1,7 @@
 # Global Skills — Windows Setup
 
 **Location:** `C:\Users\Aniket\.config\opencode\skills\`
-**Installed:** 79 skills from 12 sources, plus global always-on rules
+**Installed:** 90 skills from 15 sources, plus global always-on rules
 **Platform:** Windows + OpenCode
 **Last updated:** 2026-11-15
 
@@ -30,6 +30,9 @@ guide is never advertised to the model.
   `differential-review` for a diff, `sharp-edges` for API ergonomics.
 - Visual artifacts: `canvas-design` (posters, PNG/PDF art), `brand-guidelines`, `theme-factory`.
 - Browser verification: `webapp-testing` (Playwright).
+- Accessibility: `accessibility-engineering`. Performance: `performance-optimization`.
+- Shipping: `shipping-and-launch` (release) + `launch` (campaign) + `copywriting` (page copy).
+- API work: `api-and-interface-design`. CI: `ci-cd-and-automation`.
 
 ---
 
@@ -207,6 +210,41 @@ skill can still plan and write the composition; it cannot render.
 Personal, machine-agnostic skills also live here: `ai-operator-coding-standards`,
 `api-guide-writer`, `fluid-flow-prompt-generator`. They are not from upstream and are never
 overwritten by the updater.
+
+### 3.12 Engineering breadth — `addyosmani/agent-skills` (5 skills, MIT)
+
+| Skill ID | Use when |
+|---|---|
+| `accessibility-engineering` | WCAG 2.2 AA audit and remediation; axe-core/pa11y, keyboard and screen-reader passes |
+| `performance-optimization` | Core Web Vitals, profiling, N+1 queries, "why is this slow" |
+| `api-and-interface-design` | REST/GraphQL contracts, module boundaries, frontend↔backend types |
+| `ci-cd-and-automation` | Actions pipelines, quality gates, test runners, deploy strategy |
+| `shipping-and-launch` | Pre-launch checklist, monitoring, staged rollout, rollback |
+
+`shipping-and-launch` is the *release* side; `launch` below is the *campaign* side. They are
+complementary, not duplicates.
+
+### 3.13 Marketing, copy & analytics — `coreyhaines31/marketingskills` (3 skills, MIT)
+
+| Skill ID | Use when |
+|---|---|
+| `copywriting` | Page copy (home, landing, pricing, feature), headline choice, claim substantiation |
+| `launch` | Product Hunt, waitlists, beta/early access, announce timing, launch checklist |
+| `analytics` | Tracking plans, GA4/GTM/PostHog, event naming, "is this metric computed right" |
+
+Installed from a 54-skill marketing library; the other 51 are deliberately left out.
+
+### 3.14 Components & test authoring
+
+| Skill ID | Source | Use when |
+|---|---|---|
+| `shadcn` | `shadcn-ui/ui` (MIT) | Adding, fixing, styling or composing shadcn/ui components; presets; `components.json` |
+| `playwright-best-practices` | `currents-dev/…` (MIT) | Writing Playwright suites, POM, flaky tests, CI, auth, accessibility |
+| `semgrep` | `waybarrios/opencode-power-pack` (MIT) | Real SAST pass; use `security-review` for the manual LLM audit |
+
+`playwright-best-practices` is the weakest-provenance pick (~450 ★). It is here because it fills a
+real gap — none of the other skills teach test-suite authoring — and is MIT. Drop it if it
+disappoints; `webapp-testing` still covers running a browser.
 
 ---
 
@@ -434,6 +472,10 @@ Remove-Item "$env:USERPROFILE\.config\opencode\skills\<skill-id>" -Recurse
 | `heygen-com/hyperframes` | Apache-2.0 | Clone with `--sparse`; the repo is ~570 MB |
 | `heydamir/unslop` | CC-BY-4.0 | Attribution kept in `SKILL.md`; do not strip it |
 | 13 design/diagnostic skills | mixed, see each `SKILL.md` | Imported in a later batch; upstream repo not recorded per skill |
+| `addyosmani/agent-skills` | MIT | 123k ★; 5 of 26 skills installed |
+| `coreyhaines31/marketingskills` | MIT | 65k ★; 3 of 54 skills installed |
+| `shadcn-ui/ui` | MIT | Official shadcn skill; repo cloned sparse (`skills/`) |
+| `currents-dev/playwright-best-practices-skill` | MIT | ~450 ★ — the weakest-provenance pick, kept for the gap it fills |
 
 **Deliberately not installed:** the four `gitnexus-*` skills (`abhigyanpatwari/GitNexus`).
 GitNexus is **PolyForm Noncommercial 1.0.0**, not open source, which makes it a poor default on

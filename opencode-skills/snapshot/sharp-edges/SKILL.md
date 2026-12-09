@@ -1,7 +1,7 @@
 ---
 name: sharp-edges
-description: "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or evaluating whether code follows 'secure by default' and 'pit of success' principles. Triggers: footgun, misuse-resistant, secure defaults, API usability, dangerous configuration."
-allowed-tools: Read Grep Glob
+description: "Identify error-prone APIs, dangerous configuration, and footgun designs that enable security mistakes. Use for API ergonomics, misuse resistance, secure defaults, or pit-of-success reviews; use code-review for general defects."
+license: MIT (modified; see UPSTREAMS.json)
 ---
 
 # Sharp Edges Analysis
@@ -21,10 +21,6 @@ Evaluates whether APIs, configurations, and interfaces are resistant to develope
 - Implementation bugs (use standard code review)
 - Business logic flaws (use domain-specific analysis)
 - Performance optimization (different concern)
-
-## Agent
-
-The `sharp-edges-analyzer` agent runs the full sharp edges analysis workflow autonomously. Use it when you want a dedicated analysis of APIs, configurations, or interfaces for misuse resistance and footgun potential. The agent follows the four-phase workflow (Surface Identification, Edge Case Probing, Threat Modeling, Validate Findings) and reads language-specific references on demand.
 
 ## Core Principle
 
@@ -151,7 +147,7 @@ public function __construct(
 ) {}
 ```
 
-See [config-patterns.md](references/config-patterns.md#unvalidated-constructor-parameters) for detailed patterns.
+See [config-patterns.md](references/config-patterns.md) for detailed patterns.
 
 ### 5. Silent Failures
 
@@ -290,4 +286,4 @@ Before concluding analysis:
 - [ ] Considered all three adversary types
 - [ ] Verified error paths don't bypass security
 - [ ] Checked configuration validation
-- [ ] Constructor params validated (not just defaulted) - see [config-patterns.md](references/config-patterns.md#unvalidated-constructor-parameters)
+- [ ] Constructor params validated (not just defaulted) - see [config-patterns.md](references/config-patterns.md)

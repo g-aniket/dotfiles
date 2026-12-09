@@ -59,7 +59,7 @@ python -m pip install --user python-pptx python-docx openpyxl pypdf
 
 ## 3. Verify
 
-Expect **79** skills, each with a `SKILL.md`:
+Expect **90** skills, each with a `SKILL.md`:
 
 ```bash
 ls ~/.config/opencode/skills | wc -l
@@ -107,4 +107,5 @@ failed, and anything you skipped. Do not claim success without the counts from s
 - Do not add `"type": "module"` to `~/.config/opencode/package.json` to silence the
   `MODULE_TYPELESS_PACKAGE_JSON` warning from `design-taste-frontend`. It is cosmetic.
 - Do not delete skills that are not in the manifest. They are the user's own work.
+
 

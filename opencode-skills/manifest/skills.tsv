@@ -1,4 +1,5 @@
 id	group	repo	license
+shadcn	components	shadcn-ui/ui	unspecified
 design-taste-frontend	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	unspecified
 hallmark	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	unspecified
 impeccable	design	Nutlope/hallmark|pbakaus/impeccable|Leonxlnx/taste-skill	Apache 2.0
@@ -7,8 +8,8 @@ color-systems	design-systems	(local import, source unrecorded)	MIT
 drawio	design-systems	(local import, source unrecorded)	unspecified
 icon-systems	design-systems	(local import, source unrecorded)	MIT
 illustration-flat	design-systems	(local import, source unrecorded)	unspecified
-log-analysis	diagnostics	(local import, source unrecorded)	unspecified
-readonly-audit	security	(local import, source unrecorded)	unspecified
+log-analysis	design-systems	(local import, source unrecorded)	unspecified
+readonly-audit	design-systems	(local import, source unrecorded)	unspecified
 responsive-design	design-systems	(local import, source unrecorded)	MIT
 skeleton-screens	design-systems	(local import, source unrecorded)	MIT
 ui-animation	design-systems	(local import, source unrecorded)	MIT
@@ -24,11 +25,19 @@ pptx	documents-web	anthropics/skills	Complete terms in LICENSE.txt
 theme-factory	documents-web	anthropics/skills	Complete terms in LICENSE.txt
 webapp-testing	documents-web	anthropics/skills	Complete terms in LICENSE.txt
 xlsx	documents-web	anthropics/skills	Complete terms in LICENSE.txt
+accessibility-engineering	engineering	addyosmani/agent-skills	MIT
+api-and-interface-design	engineering	addyosmani/agent-skills	MIT
+ci-cd-and-automation	engineering	addyosmani/agent-skills	MIT
+performance-optimization	engineering	addyosmani/agent-skills	MIT
+shipping-and-launch	engineering	addyosmani/agent-skills	MIT
 upwork-client-messenger	freelance	abullaisi/upwork-skills	MIT
 upwork-invitation-responder	freelance	abullaisi/upwork-skills	MIT
 upwork-job-qualifier	freelance	abullaisi/upwork-skills	MIT
 upwork-profile-optimizer	freelance	abullaisi/upwork-skills	MIT
 upwork-proposal-writer	freelance	abullaisi/upwork-skills	MIT
+analytics	marketing	coreyhaines31/marketingskills	MIT
+copywriting	marketing	coreyhaines31/marketingskills	MIT
+launch	marketing	coreyhaines31/marketingskills	MIT
 oss-contribute	oss	chiruu12/OSS-Skills	MIT
 oss-debug-ci	oss	chiruu12/OSS-Skills	MIT
 oss-evaluate-repo	oss	chiruu12/OSS-Skills	MIT
@@ -56,11 +65,12 @@ pr	planning	mattpocock/skills	MIT
 research	planning	mattpocock/skills	MIT
 to-spec	planning	mattpocock/skills	MIT
 to-tickets	planning	mattpocock/skills	MIT
-differential-review	security	waybarrios/opencode-power-pack	unspecified
+differential-review	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
 insecure-defaults	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
 security-review	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
 security-threat-model	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
-sharp-edges	security	waybarrios/opencode-power-pack	unspecified
+semgrep	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
+sharp-edges	security	waybarrios/opencode-power-pack	MIT (modified; see UPSTREAMS.json)
 brainstorming	superpowers	obra/superpowers	MIT
 diagnosing-superpowers	superpowers	obra/superpowers	MIT
 dispatching-parallel-agents	superpowers	obra/superpowers	MIT
@@ -76,5 +86,6 @@ using-superpowers	superpowers	obra/superpowers	MIT
 verification-before-completion	superpowers	obra/superpowers	MIT
 writing-plans	superpowers	obra/superpowers	MIT
 writing-skills	superpowers	obra/superpowers	MIT
+playwright-best-practices	testing	currents-dev/playwright-best-practices-skill	MIT
 hyperframes	video	heygen-com/hyperframes	unspecified
 media-use	video	heygen-com/hyperframes	unspecified
